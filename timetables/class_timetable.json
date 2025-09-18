@@ -1,0 +1,292 @@
+{
+  "Monday": [
+    {
+      "time_start": "10:00",
+      "time_end": "10:40",
+      "subject": "Web Development using Frameworks",
+      "teacher": "Nisar Iqbal Wani Sir",
+      "type": "Lab & Class"
+    },
+    {
+      "time_start": "10:40",
+      "time_end": "11:20",
+      "subject": "Web Development using Frameworks",
+      "teacher": "Nisar Iqbal Wani Sir",
+      "type": "Lab & Class"
+    },
+    {
+      "time_start": "11:20",
+      "time_end": "12:00",
+      "subject": "Data Analysis and Algorithm",
+      "teacher": "Bilal Sir",
+      "type": "Theory"
+    },
+    {
+      "time_start": "12:00",
+      "time_end": "12:40",
+      "subject": "Software Engineering",
+      "teacher": "Ma'am",
+      "type": "Theory"
+    },
+    {
+      "time_start": "12:40",
+      "time_end": "13:20",
+      "subject": "Break",
+      "teacher": "\u2014",
+      "type": "Break"
+    },
+    {
+      "time_start": "13:20",
+      "time_end": "14:00",
+      "subject": "Operating System",
+      "teacher": "Nisar Ahmad Kangoo Sir",
+      "type": "Theory"
+    },
+    {
+      "time_start": "14:00",
+      "time_end": "15:20",
+      "subject": "Lab - DAA/OS",
+      "teacher": "\u2014",
+      "type": "Lab"
+    },
+    {
+      "time_start": "15:20",
+      "time_end": "16:00",
+      "subject": "Project",
+      "teacher": "\u2014",
+      "type": "Project"
+    }
+  ],
+  "Tuesday": [
+    {
+      "time_start": "10:00",
+      "time_end": "10:40",
+      "subject": "Web Development using Frameworks",
+      "teacher": "Nisar Iqbal Wani Sir",
+      "type": "Lab & Class"
+    },
+    {
+      "time_start": "10:40",
+      "time_end": "11:20",
+      "subject": "Web Development using Frameworks",
+      "teacher": "Nisar Iqbal Wani Sir",
+      "type": "Lab & Class"
+    },
+    {
+      "time_start": "11:20",
+      "time_end": "12:00",
+      "subject": "Data Analysis and Algorithm",
+      "teacher": "Bilal Sir",
+      "type": "Theory"
+    },
+    {
+      "time_start": "12:00",
+      "time_end": "12:40",
+      "subject": "Software Engineering",
+      "teacher": "Ma'am",
+      "type": "Theory"
+    },
+    {
+      "time_start": "12:40",
+      "time_end": "13:20",
+      "subject": "Break",
+      "teacher": "\u2014",
+      "type": "Break"
+    },
+    {
+      "time_start": "13:20",
+      "time_end": "14:00",
+      "subject": "Operating System",
+      "teacher": "Nisar Ahmad Kangoo Sir",
+      "type": "Theory"
+    },
+    {
+      "time_start": "14:00",
+      "time_end": "15:20",
+      "subject": "Lab - DAA/OS",
+      "teacher": "\u2014",
+      "type": "Lab"
+    },
+    {
+      "time_start": "15:20",
+      "time_end": "16:00",
+      "subject": "Project",
+      "teacher": "\u2014",
+      "type": "Project"
+    }
+  ],
+  "Wednesday": [
+    {
+      "time_start": "10:00",
+      "time_end": "10:40",
+      "subject": "Web Development using Frameworks",
+      "teacher": "Nisar Iqbal Wani Sir",
+      "type": "Lab & Class"
+    },
+    {
+      "time_start": "10:40",
+      "time_end": "11:20",
+      "subject": "Web Development using Frameworks",
+      "teacher": "Nisar Iqbal Wani Sir",
+      "type": "Lab & Class"
+    },
+    {
+      "time_start": "11:20",
+      "time_end": "12:00",
+      "subject": "Data Analysis and Algorithm",
+      "teacher": "Bilal Sir",
+      "type": "Theory"
+    },
+    {
+      "time_start": "12:00",
+      "time_end": "12:40",
+      "subject": "Software Engineering",
+      "teacher": "Ma'am",
+      "type": "Theory"
+    },
+    {
+      "time_start": "12:40",
+      "time_end": "13:20",
+      "subject": "Break",
+      "teacher": "\u2014",
+      "type": "Break"
+    },
+    {
+      "time_start": "13:20",
+      "time_end": "14:00",
+      "subject": "Operating System",
+      "teacher": "Nisar Ahmad Kangoo Sir",
+      "type": "Theory"
+    },
+    {
+      "time_start": "14:00",
+      "time_end": "15:20",
+      "subject": "Lab - DAA/OS",
+      "teacher": "\u2014",
+      "type": "Lab"
+    },
+    {
+      "time_start": "15:20",
+      "time_end": "16:00",
+      "subject": "Project",
+      "teacher": "\u2014",
+      "type": "Project"
+    }
+  ],
+  "Thursday": [
+    {
+      "time_start": "10:00",
+      "time_end": "10:40",
+      "subject": "Web Development using Frameworks",
+      "teacher": "Nisar Iqbal Wani Sir",
+      "type": "Lab & Class"
+    },
+    {
+      "time_start": "10:40",
+      "time_end": "11:20",
+      "subject": "Web Development using Frameworks",
+      "teacher": "Nisar Iqbal Wani Sir",
+      "type": "Lab & Class"
+    },
+    {
+      "time_start": "11:20",
+      "time_end": "12:00",
+      "subject": "Data Analysis and Algorithm",
+      "teacher": "Bilal Sir",
+      "type": "Theory"
+    },
+    {
+      "time_start": "12:00",
+      "time_end": "12:40",
+      "subject": "Software Engineering",
+      "teacher": "Ma'am",
+      "type": "Theory"
+    },
+    {
+      "time_start": "12:40",
+      "time_end": "13:20",
+      "subject": "Break",
+      "teacher": "\u2014",
+      "type": "Break"
+    },
+    {
+      "time_start": "13:20",
+      "time_end": "14:00",
+      "subject": "Operating System",
+      "teacher": "Nisar Ahmad Kangoo Sir",
+      "type": "Theory"
+    },
+    {
+      "time_start": "14:00",
+      "time_end": "15:20",
+      "subject": "Lab - DAA/OS",
+      "teacher": "\u2014",
+      "type": "Lab"
+    },
+    {
+      "time_start": "15:20",
+      "time_end": "16:00",
+      "subject": "Project",
+      "teacher": "\u2014",
+      "type": "Project"
+    }
+  ],
+  "Friday": [
+    {
+      "time_start": "10:00",
+      "time_end": "10:40",
+      "subject": "Web Development using Frameworks",
+      "teacher": "Nisar Iqbal Wani Sir",
+      "type": "Lab & Class"
+    },
+    {
+      "time_start": "10:40",
+      "time_end": "11:20",
+      "subject": "Web Development using Frameworks",
+      "teacher": "Nisar Iqbal Wani Sir",
+      "type": "Lab & Class"
+    },
+    {
+      "time_start": "11:20",
+      "time_end": "12:00",
+      "subject": "Data Analysis and Algorithm",
+      "teacher": "Bilal Sir",
+      "type": "Theory"
+    },
+    {
+      "time_start": "12:00",
+      "time_end": "12:40",
+      "subject": "Software Engineering",
+      "teacher": "Ma'am",
+      "type": "Theory"
+    },
+    {
+      "time_start": "12:40",
+      "time_end": "13:20",
+      "subject": "Break",
+      "teacher": "\u2014",
+      "type": "Break"
+    },
+    {
+      "time_start": "13:20",
+      "time_end": "14:00",
+      "subject": "Operating System",
+      "teacher": "Nisar Ahmad Kangoo Sir",
+      "type": "Theory"
+    },
+    {
+      "time_start": "14:00",
+      "time_end": "15:20",
+      "subject": "Lab - DAA/OS",
+      "teacher": "\u2014",
+      "type": "Lab"
+    },
+    {
+      "time_start": "15:20",
+      "time_end": "16:00",
+      "subject": "Project",
+      "teacher": "\u2014",
+      "type": "Project"
+    }
+  ]
+}
